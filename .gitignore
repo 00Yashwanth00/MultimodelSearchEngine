@@ -1,0 +1,6 @@
+*.txt
+*.odt
+*.docx
+node_modules/
+data/
+env/
